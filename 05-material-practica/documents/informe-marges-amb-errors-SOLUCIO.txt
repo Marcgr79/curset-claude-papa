@@ -1,0 +1,12 @@
+SOLUCIÓ — informe-marges-amb-errors.txt (material de pràctica, M3-L05)
+
+Error 1 — Marge mal calculat
+Peròxid d'hidrogen 35% (QV-104): (0,74 − 0,55) ÷ 0,74 = 25,7%, no 28,7%.
+
+Error 2 — Producte que no és al top 5
+L'àcid cítric (20,6%) no és el 5è. El 5è és la Glicerina refinada 99,5% (QV-208): cost 1,15, preu 1,49 → 22,8%. Per davant de l'àcid cítric també hi ha la sosa càustica (21,4%) i el bicarbonat sòdic (21,2%).
+
+Error 3 — Afirmació falsa a la conclusió
+"Tots els productes superen el 12% de marge" és fals: l'hipoclorit sòdic (QV-503) té un 11,1%, i el mateix informe ho diu dues línies més amunt.
+
+Lliçó: les xifres que estan bé (Vallcide, Vallfoam, Vallsperse, els 3 marges més baixos) fan que et fiïs de tot l'informe. Comprova sempre almenys una xifra a mà i llegeix la conclusió amb lupa.

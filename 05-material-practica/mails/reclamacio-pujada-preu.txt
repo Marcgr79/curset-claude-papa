@@ -1,0 +1,87 @@
+FIL DE CORREUS — FICTICI (material de pràctica del curset)
+Empresa: Químiques del Vallès SA · Client: Polimers Iberia SL
+Llegeix-lo de baix a dalt o de dalt a baix: el més antic és el primer.
+
+======================================================================
+De:      Jordi Puig <jordi.puig@quimiquesvalles.example>
+Per a:   Ana Ruiz <aruiz@polimersiberia.example>
+Data:    dilluns, 16 de novembre de 2026, 9:12
+Assumpte: Actualització de tarifes 2027 — Químiques del Vallès
+
+Benvolguda Ana,
+
+Com cada any per aquestes dates, t'envio l'actualització de tarifes que entrarà en vigor l'1 de gener de 2027.
+
+Després d'un 2026 amb increments sostinguts del cost de l'energia i de diverses matèries primeres, ens veiem obligats a aplicar els ajustos següents als productes que compreu habitualment:
+
+  - Valltex DOTP (QV-305): de 1,62 €/kg a 1,75 €/kg (+8,0%)
+  - Vallacryl E-45 (QV-301): de 1,80 €/kg a 1,93 €/kg (+7,5%)
+  - Carbonat càlcic micronitzat (QV-306): de 0,21 €/kg a 0,22 €/kg (+6,0%)
+  - PVA 88% (QV-303): de 2,60 €/kg a 2,78 €/kg (+7,0%)
+
+Els preus inclouen el vostre descompte habitual del 5%. Les condicions de pagament (60 dies) no varien.
+
+Quedo a la teva disposició per comentar-ho quan vulguis.
+
+Salutacions cordials,
+Jordi Puig
+Key Account Manager · Químiques del Vallès SA
+
+======================================================================
+De:      Ana Ruiz <aruiz@polimersiberia.example>
+Per a:   Jordi Puig <jordi.puig@quimiquesvalles.example>
+Data:    dimecres, 18 de novembre de 2026, 17:46
+Assumpte: RE: Actualització de tarifes 2027 — Químiques del Vallès
+
+Hola Jordi,
+
+Et seré sincera: aquesta carta ens ha sentat molt malament.
+
+Fa dotze anys que us comprem i aquest és el tercer any seguit que ens apugeu els preus. El 2025 ja vam acceptar un +4% sense discutir. Ara un +8% en el DOTP, que és el 60% del que us comprem, és simplement inassumible. El nostre client principal (automoció) ens ha congelat preus per al 2027 i no podem repercutir res.
+
+A més, us recordo que al setembre vam tenir DUES entregues de DOTP amb retard (una de 6 dies) i ningú ens va trucar per avisar. Vam haver de parar una línia mig torn.
+
+Tinc ofertes sobre la taula d'un altre proveïdor amb el DOTP a 1,66 €/kg posat a planta. No m'agradaria canviar, perquè la vostra qualitat és bona i el servei tècnic també, però si no hi ha un gest important no tindré més remei que moure com a mínim la meitat del volum a partir del febrer.
+
+Necessito una resposta abans del 30 de novembre, que tenim comitè de compres.
+
+Ana Ruiz
+Cap de Compres · Polimers Iberia SL
+
+======================================================================
+De:      Jordi Puig <jordi.puig@quimiquesvalles.example>
+Per a:   Ana Ruiz <aruiz@polimersiberia.example>
+Data:    dijous, 19 de novembre de 2026, 8:30
+Assumpte: RE: RE: Actualització de tarifes 2027 — Químiques del Vallès
+
+Hola Ana,
+
+Gràcies per ser tan clara. Ho entenc perfectament. Ho estic mirant amb la Montse (Direcció Comercial) i et dic alguna cosa aviat.
+
+Jordi
+
+======================================================================
+De:      Ana Ruiz <aruiz@polimersiberia.example>
+Per a:   Jordi Puig <jordi.puig@quimiquesvalles.example>
+CC:      Montse Vidal <montse.vidal@quimiquesvalles.example>
+Data:    dimecres, 25 de novembre de 2026, 12:05
+Assumpte: RE: RE: RE: Actualització de tarifes 2027 — Químiques del Vallès
+
+Jordi,
+
+Encara no tinc cap resposta i el comitè és dilluns. Poso la Montse en còpia.
+
+Com a mínim necessito saber:
+1) Si podeu revisar el preu del DOTP.
+2) Què pensareu fer perquè no es repeteixin els retards.
+3) Si hi ha marge per a un acord de volum a 12 mesos.
+
+Ana
+
+======================================================================
+[NOTA INTERNA — no forma part del fil, és el que saps tu com a Jordi]
+- Cost del DOTP: 1,48 €/kg (2026), previst +7% el 2027. Amb el preu 2026 d'aquest client (1,62) el marge ja és només d'un 9%: no hi ha gaire espai per baixar.
+- La Montse t'autoritza: DOTP fins a 1,70 €/kg (+5%) si signen un acord de 12 mesos amb un mínim de 400 tones/any.
+- Els retards del setembre van ser per una aturada de la planta de Tarragona (proveïdor de matèria primera). Logística (Laura Pons) ja ha posat estoc de seguretat de 60 t per a clients clau.
+- Polimers Iberia ha baixat un 11% de facturació el 2026 (vegeu excels/vendes-2025-2026.xlsx).
+======================================================================

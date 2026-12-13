@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curs de Claude — pas a pas</title>
+<script>
+/* Aplica la mida de lletra i el contrast abans de pintar (evita parpelleig) */
+try { var s = JSON.parse(localStorage.getItem('curset-claude-papa-v1') || '{}');
+  document.documentElement.className = 'f' + (s.font == null ? 1 : s.font) + (s.contrast ? ' contrast' : '');
+} catch (e) { document.documentElement.className = 'f1'; }
+</script>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<a class="salta" href="#principal">Salta al contingut</a>
+<header class="capcal">
+  <button type="button" id="btn-menu" class="btn-icona" aria-label="Obrir el menú" aria-expanded="false">☰ <span class="nomes-gran">Menú</span></button>
+  <a href="#/" class="marca-curs"><span class="logo">C</span><span class="marca-text">Curs de Claude</span></a>
+  <div class="progres-cap" title="Progrés del curs">
+    <div class="barra"><div class="barra-ple" id="barra-global"></div></div>
+    <span id="pct-global">0%</span>
+  </div>
+  <div class="eines">
+    <button type="button" id="btn-menys" class="btn-icona" aria-label="Lletra més petita">A−</button>
+    <button type="button" id="btn-mes" class="btn-icona" aria-label="Lletra més gran">A+</button>
+    <button type="button" id="btn-contrast" class="btn-icona" aria-pressed="false" aria-label="Alt contrast">◐ <span class="nomes-gran">Contrast</span></button>
+  </div>
+  <div class="cerca">
+    <input type="search" id="cerca" placeholder="🔍 Cerca (p.ex. mail, Excel, preu…)" aria-label="Cerca al curs" autocomplete="off">
+  </div>
+</header>
+<div class="cos">
+  <nav id="menu" class="menu" aria-label="Índex del curs"></nav>
+  <div class="vel" id="vel" hidden></div>
+  <main id="principal" tabindex="-1"></main>
+</div>
+<button type="button" id="btn-menu-flot" class="menu-flot" aria-label="Obrir l'índex del curs">☰ Índex</button>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script type="application/json" id="dades">__DADES__</script>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>

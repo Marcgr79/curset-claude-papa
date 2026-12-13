@@ -1,0 +1,217 @@
+EMAIL THREAD — FICTITIOUS (practice material for the course)
+Company: Químiques del Vallès SA (QVSA) · Customer: Nordhavn Plastics A/S (Denmark)
+Exercise: ask Claude to summarise this thread in Catalan, list the open issues, who owes what, and draft the next reply.
+Oldest message first.
+
+======================================================================
+From:    Lars Thygesen <lmi@nordhavnplastics.example>
+To:      Jordi Puig <jordi.puig@quimiquesvalles.example>
+Date:    Tue, 8 Sep 2026, 08:41
+Subject: Delivery PO 4500-2231 – where is the truck?
+
+Hi Jordi,
+
+Our PO 4500-2231 (24 t Valltex DOTP, bulk) was confirmed for delivery on 3 September at our Aarhus plant, DAP. It is now the 8th and the truck has not arrived. Nobody from your side has informed us.
+
+We have stock for approximately 4 more days. Please let me know today when we can expect the material. If we run out we will have to stop line 3, which supplies one of our biggest customers in Germany.
+
+Best regards,
+Lars Thygesen
+Procurement Manager
+Nordhavn Plastics A/S
+
+======================================================================
+From:    Jordi Puig
+To:      Lars Thygesen
+CC:      Laura Pons <laura.pons@quimiquesvalles.example>
+Date:    Tue, 8 Sep 2026, 11:15
+Subject: RE: Delivery PO 4500-2231 – where is the truck?
+
+Dear Lars,
+
+My sincere apologies, you should have been informed. Our raw material supplier had an unplanned shutdown at the end of August and our production of DOTP was delayed by five days.
+
+Laura Pons from our logistics team (in copy) confirms the truck will be loaded on Thursday 10 September, with an estimated arrival in Aarhus on Monday 14 September. To protect your line 3, we can send 6 t in a smaller express truck tomorrow, arriving Friday 11. The extra freight cost will be on us.
+
+Please confirm if you want the express partial delivery.
+
+Kind regards,
+Jordi
+
+======================================================================
+From:    Lars Thygesen
+To:      Jordi Puig
+CC:      Laura Pons
+Date:    Tue, 8 Sep 2026, 12:02
+Subject: RE: RE: Delivery PO 4500-2231 – where is the truck?
+
+Jordi, yes please, send the 6 t express. Thanks for the quick reaction. But I need to understand why we were not informed. This is the second time this year (the first was in March, 2 days late, smaller impact).
+
+Lars
+
+======================================================================
+From:    Laura Pons
+To:      Lars Thygesen
+CC:      Jordi Puig
+Date:    Fri, 11 Sep 2026, 16:30
+Subject: RE: RE: RE: Delivery PO 4500-2231 – where is the truck?
+
+Dear Mr Thygesen,
+
+The express delivery of 6 t was received at your plant today at 10:20 (CMR attached). The remaining 18 t left our warehouse today and will arrive on Monday 14 September in the morning.
+
+We have also put in place a new procedure: any delay of more than 24 hours on export orders is now communicated automatically to the customer by our customer service team (Núria Camps).
+
+Best regards,
+Laura Pons
+Logistics Manager, Químiques del Vallès SA
+
+======================================================================
+From:    Lars Thygesen
+To:      Jordi Puig
+CC:      Xavier Soler <xavier.soler@quimiquesvalles.example>
+Date:    Thu, 1 Oct 2026, 09:55
+Subject: Quality complaint – Valltex DOTP lot 2609-077
+
+Hi Jordi,
+
+Unfortunately now we have a quality problem. Lot 2609-077 (the 18 t delivered on 14 September) shows a colour of 45 APHA. Your specification says max 30 APHA. Our customer has rejected 3 t of finished compound because of a yellowish tone.
+
+We have quarantined the remaining 11 t of this lot in our tank. Samples are being sent to your lab by courier today.
+
+We expect:
+- an 8D report,
+- replacement of the 11 t,
+- compensation for the 3 t of rejected compound (cost approx. EUR 7,800 – detailed calculation to follow).
+
+I must also tell you that our management is now questioning whether to keep QVSA as main supplier for 2027. Our contract expires on 31 December.
+
+Lars
+
+======================================================================
+From:    Xavier Soler
+To:      Lars Thygesen
+CC:      Jordi Puig
+Date:    Tue, 6 Oct 2026, 14:10
+Subject: RE: Quality complaint – Valltex DOTP lot 2609-077
+
+Dear Lars,
+
+We received your samples yesterday. Our lab confirms 44 APHA on your sample, while our retained sample from the same lot shows 28 APHA. This suggests a possible contamination or degradation after loading. We are investigating two hypotheses:
+1. Residue in the tank truck (the carrier for the 18 t was a subcontractor we do not normally use, because of the rush).
+2. Storage temperature in your tank.
+
+We will send the 8D report by 20 October. In the meantime, and without waiting for the conclusion, we will replace the 11 t free of charge. Jordi will coordinate the delivery date.
+
+Best regards,
+Xavier Soler
+Quality Manager, Químiques del Vallès SA
+
+======================================================================
+From:    Jordi Puig
+To:      Lars Thygesen
+Date:    Wed, 7 Oct 2026, 08:20
+Subject: RE: RE: Quality complaint – Valltex DOTP lot 2609-077
+
+Lars,
+
+Replacement 11 t can arrive on 15 October. Please tell me if you prefer to keep or return the quarantined material (we can collect it at our cost).
+
+About the EUR 7,800: please send the detailed calculation and I will discuss it internally once we have the 8D conclusion.
+
+And about 2027: I would really like to meet you in Aarhus to talk about it face to face. Would 4 or 5 November work?
+
+Jordi
+
+======================================================================
+From:    Lars Thygesen
+To:      Jordi Puig
+Date:    Wed, 7 Oct 2026, 13:47
+Subject: RE: RE: RE: Quality complaint – Valltex DOTP lot 2609-077
+
+15 October is fine. Please collect the 11 t, we don't want to keep it.
+Calculation of the compensation attached (EUR 7,820).
+5 November at 10:00 in Aarhus works. Please bring proposals for:
+- price 2027 (we saw the market is going up but we have competing offers),
+- a guaranteed safety stock,
+- the updated REACH registration info and SDS in Danish for the new DOTP grade.
+
+Lars
+
+======================================================================
+From:    Xavier Soler
+To:      Lars Thygesen
+CC:      Jordi Puig
+Date:    Mon, 19 Oct 2026, 17:05
+Subject: 8D report – lot 2609-077
+
+Dear Lars,
+
+Please find attached the 8D report. Summary:
+- Root cause: residue of a previous load (a phthalate-free plasticiser with higher colour) in the subcontractor's tank truck. Washing certificate was incomplete and our dispatch team did not check it.
+- Corrective actions: (a) only approved carriers for DOTP bulk, no exceptions; (b) mandatory check of the washing certificate before loading, with photo in the system; (c) training of the dispatch team, done on 16 October.
+- Effectiveness check: next 10 bulk loads will be tested for colour at destination.
+
+We accept the claim. Jordi will confirm the compensation.
+
+Xavier
+
+======================================================================
+From:    Lars Thygesen
+To:      Jordi Puig
+CC:      Xavier Soler
+Date:    Tue, 27 Oct 2026, 10:12
+Subject: RE: 8D report – lot 2609-077
+
+Thanks Xavier, a good and honest report. Appreciated.
+
+Jordi, I still have no confirmation about the EUR 7,820. I would like this closed before our meeting on 5 November. Also please note our Finance needs the credit note before 30 November for the year-end closing.
+
+Lars
+
+======================================================================
+From:    Jordi Puig
+To:      Lars Thygesen
+Date:    Mon, 9 Nov 2026, 18:40
+Subject: Follow-up of our meeting in Aarhus – 5 November
+
+Dear Lars,
+
+Thank you again for your time in Aarhus and for the visit to line 3. As agreed, here is a summary of our proposal for 2027:
+
+1. Price Valltex DOTP 2027: EUR 1.71/kg DAP Aarhus (list price increase of 8% reduced to +6% for Nordhavn, from EUR 1.61).
+2. Annual volume: 600 t, call-offs of 24 t.
+3. Safety stock: 72 t reserved for Nordhavn in our warehouse (3 trucks).
+4. Delivery performance: if a delivery is more than 2 days late without prior notice, a 2% discount on that invoice.
+5. Duration: 12 months, from 1 January to 31 December 2027.
+
+The credit note for EUR 7,820 has been approved and will be issued this week.
+
+Regarding REACH and the SDS in Danish: our regulatory team is preparing them, I will send them separately.
+
+Looking forward to your feedback.
+
+Best regards,
+Jordi
+
+======================================================================
+From:    Lars Thygesen
+To:      Jordi Puig
+Date:    Thu, 3 Dec 2026, 15:22
+Subject: RE: Follow-up of our meeting in Aarhus – 5 November
+
+Hi Jordi,
+
+Sorry for the slow answer, we had a busy month.
+
+Our management is positive about the proposal in general. Points:
+- Price: we can accept +5% (EUR 1.69/kg), not +6%. The competing offer is at EUR 1.67.
+- Volume: OK with 600 t, but we would like the option of +20% if a new project with our German customer starts in Q2.
+- Safety stock and late-delivery clause: OK, thanks.
+- Credit note: Finance tells me it has NOT been received yet. Please check urgently, deadline 30 November has passed and now it will go into January.
+- REACH / Danish SDS: still missing. We cannot use the new grade without it.
+
+If we can agree on the price, we can sign before 18 December.
+
+Best regards,
+Lars

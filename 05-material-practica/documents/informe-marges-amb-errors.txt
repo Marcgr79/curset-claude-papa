@@ -1,0 +1,23 @@
+INFORME DE MARGES "FET AMB IA" — FICTICI, AMB 3 ERRORS AMAGATS (material de pràctica, M3)
+Font que diu fer servir: excels/llista-preus-costos-2026.xlsx (full "Preus i costos")
+Exercici: troba els 3 errors comparant-lo amb l'Excel. La solució és a informe-marges-amb-errors-SOLUCIO.txt (no hi miris abans!).
+
+----------------------------------------------------------------------
+
+Informe de marges — tarifa 2026
+Preparat per a: Montse Vidal, Directora Comercial
+
+Top 5 productes per marge %
+1. Vallcide IT-15 (QV-404): cost 3,99 €/kg, preu 6,20 €/kg → 35,6%
+2. Vallfoam S-10 (QV-403): cost 3,38 €/kg, preu 4,95 €/kg → 31,7%
+3. Vallsperse D-40 (QV-405): cost 1,90 €/kg, preu 2,68 €/kg → 29,1%
+4. Peròxid d'hidrogen 35% (QV-104): cost 0,55 €/kg, preu 0,74 €/kg → 28,7%
+5. Àcid cítric anhidre (QV-108): cost 1,08 €/kg, preu 1,36 €/kg → 20,6%
+
+Els 3 marges més baixos
+1. Hipoclorit sòdic 15% (QV-503): cost 0,24 €/kg, preu 0,27 €/kg → 11,1%
+2. Diòxid de titani rútil (QV-304): cost 2,64 €/kg, preu 3,05 €/kg → 13,4%
+3. Valltex DOTP (QV-305): cost 1,48 €/kg, preu 1,71 €/kg → 13,5%
+
+Conclusió
+Les especialitats (biocida, antiescumant, dispersant) són les que més marge deixen i convé empènyer-les. La part baixa de la llista està concentrada en commodities amb molta competència. La bona notícia és que tots els productes de la llista superen el 12% de marge, de manera que no hi ha cap referència en zona de risc.

@@ -1,0 +1,21 @@
+NOTES DE VISITA — FICTÍCIES (material de pràctica)
+Escrites al mòbil a l'aparcament, just després de la visita. Exercici: demana a Claude un informe de visita ordenat, amb accions i responsables.
+
+---
+
+visita pintures mediterrania 10/12 quart de poblet
+amb vicent esteve (dir tecnic) + rosa (compres, nova, cognom? Rosa Benet crec) + un noi de producció q no recordo nom
+
+- contents en general amb el servei, pero lo de la viscositat del vallacryl ha preocupat, s'ha solucionat amb la visita del xavier (era la T del magatzem, 6 graus!!) -> ells posaran calefacció a la nau B al gener
+- volen creixer 2027: nova linia pintura exterior "facana premium" a partir de abril. Necessitarien +15% de vallacryl i probablement emulsió especial per a exterior (resistència UV) -> preguntar al lab si tenim alguna cosa / la E-60 que s'estava desenvolupant??
+- TiO2: compren a nosaltres el 70%, la resta a un trader xines, + barat pero qualitat irregular. Rosa vol "unificar proveidors" -> OPORTUNITAT 30% restant = uns 30 t/any
+- pujada de preus: la rosa s'ha queixat, diu q la competencia ha pujat menys (+5%). jo he dit que mantenim preu si fan comanda gran abans 20/12. Vicent sembla d'acord, Rosa ho ha de consultar amb gerencia
+- mostres vallsperse D-40: els interessa, enviar 5kg a l'atenció del Vicent ABANS de Nadal
+- ah! queixa factura nov adreça malament -> nuria ja ho sap?? comprovar
+- volen formació en seguretat sobre manipulació de biocides (Vallcide) per als operaris nous, 2h, gener-febrer. Ho pot fer algú de HSE nostre?
+- palets: diuen que els GRG venen amb etiquetes mig despenjades, foto al mòbil
+- próxima reunió: març, a la nostra planta (volen veure el lab)
+- vicent m'ha dit en privat que la empresa està pensant en comprar una fàbrica petita a Múrcia... no ho diguis a ningú. potencial gran si passa
+- Rosa: molt d'excel, molt de números, vol informe mensual de consums i preus. li fem?? podria ser un artifact/dashboard
+
+volums aprox 2026: vallacryl ~550 t, tio2 ~100 t nostre, carbonat càlcic ~350 t, antiescumant 10 t, biocida 7 t, vallsperse 0 (prova)

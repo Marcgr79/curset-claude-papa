@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<title>Kit d'arrencada — Claude</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5pt; line-height: 1.38; color: #1d1d1b; margin: 0; }
+  h1 { font-size: 22pt; margin: 0; color: #c15f3c; }
+  .sub { margin: 1mm 0 4mm; color: #555; font-size: 11pt; border-bottom: 2px solid #c15f3c; padding-bottom: 2.5mm; }
+  h2 { font-size: 13pt; margin: 4.5mm 0 2mm; color: #fff; background: #3d3929; padding: 1.2mm 3mm; border-radius: 1.2mm; }
+  p { margin: 0 0 2mm; }
+  .box { background: #f6efe9; border-radius: 2mm; padding: 2.5mm 4mm; }
+  .cols { display: flex; gap: 4mm; }
+  .cols > div { flex: 1; }
+  ol, ul { margin: 0; padding-left: 6mm; }
+  li { margin-bottom: 1.2mm; }
+  .sem { display: flex; gap: 3mm; }
+  .sem div { flex: 1; border-radius: 2mm; padding: 2.5mm 3mm; border: 2px solid; }
+  .verd { border-color: #2e7d32; background: #eef6ee; }
+  .groc { border-color: #d4a017; background: #fdf7e6; }
+  .verm { border-color: #c62828; background: #fbecec; }
+  .sem b.t { display: block; font-size: 12pt; margin-bottom: 1mm; }
+  .verd b.t { color: #2e7d32; } .groc b.t { color: #a67c00; } .verm b.t { color: #c62828; }
+  .sem span { font-size: 10.3pt; }
+  .pr li { margin-bottom: 4mm; break-inside: avoid; }
+  .pr .p { display: block; font-style: italic; color: #444; font-size: 11.6pt; background: #faf8f5; border-left: 3px solid #c15f3c; padding: 1mm 2.5mm; margin-top: 0.8mm; }
+  .page2 { break-before: page; }
+  .ajuda { margin-top: 4mm; }
+  .linia { display: inline-block; min-width: 60mm; border-bottom: 1px solid #999; }
+</style>
+</head>
+<body>
+
+<h1>Benvingut a Claude</h1>
+<p class="sub">El teu kit d'arrencada · Guarda'l a prop del portàtil</p>
+
+<h2>Què és Claude?</h2>
+<p>Claude és un <b>assistent d'intel·ligència artificial</b>. Li escrius (o li parles) com a un col·laborador i et fa la feina en segons: redacta i tradueix mails, analitza Excels, prepara presentacions i visites, busca informació del sector.</p>
+<div class="box">Pensa en Claude com en un <b>becari molt brillant</b>: és ràpid i sap moltes coses, però <b>li has d'explicar bé què vols</b> i <b>revisar el que et dona</b> abans d'enviar-ho a ningú.</div>
+
+<h2>Com hi entres</h2>
+<div class="cols">
+  <div>
+    <b>Al portàtil</b>
+    <ol>
+      <li>Obre el navegador (Chrome o Edge).</li>
+      <li>Ves a <b>claude.ai</b>.</li>
+      <li>Entra amb el teu <b>correu personal</b>.</li>
+    </ol>
+    <p style="margin-top:1.5mm">El teu correu: <span class="linia" style="min-width:45mm">&nbsp;</span></p>
+    <p style="font-size:10.3pt;margin-top:1.5mm">L'app d'escriptori, només quan informàtica (IT) t'ho hagi autoritzat.</p>
+  </div>
+  <div>
+    <b>Al mòbil</b>
+    <ol>
+      <li>Obre l'app <b>Claude</b> (de l'editor Anthropic).</li>
+      <li>Entra amb el <b>mateix correu</b>.</li>
+      <li>Toca el <b>micròfon</b> per parlar-li, o el <b>+</b> per fer una foto.</li>
+    </ol>
+    <p style="font-size:10.3pt;margin-top:1.5mm">Veuràs les mateixes converses al mòbil i al portàtil.</p>
+  </div>
+</div>
+<p style="margin-top:2.5mm"><b>El curs:</b> obre la drecera <b>"Curs Claude"</b> de l'Escriptori. 30 minuts al dia: 2 lliçons i una feina real.</p>
+
+<h2>Les 3 regles de seguretat: el semàfor</h2>
+<p>El teu portàtil és de l'empresa i el teu compte de Claude és personal. Abans d'enganxar res, mira de quin color és:</p>
+<div class="sem">
+  <div class="verd"><b class="t">● VERD · Endavant</b><span>Informació pública o general: mails sense dades sensibles, notícies, webs de clients, normativa, fitxes de seguretat públiques, preparar arguments.</span></div>
+  <div class="groc"><b class="t">● GROC · Només anonimitzat</b><span>Mails, notes i Excels de feina, canviant noms per <b>"Client A"</b> i preus per <b>índex 100</b>. La clau, guarda-la tu, no a Claude.</span></div>
+  <div class="verm"><b class="t">● VERMELL · Mai</b><span>Preus i marges reals d'un client amb el seu nom, contractes, fórmules, dades personals, plans estratègics, documents "Confidencial", contrasenyes.</span></div>
+</div>
+<p style="margin-top:2.5mm;font-size:10.8pt">I sempre: <b>revisa les xifres</b> que et doni Claude. I si la política d'IA de l'empresa és més estricta, <b>mana la política</b>.</p>
+
+<div class="page2">
+<h1 style="font-size:18pt">Els teus 5 primers prompts</h1>
+<p class="sub">Copia'ls, omple els <b>[buits]</b> i envia'ls. Si el resultat no t'agrada, no comencis de nou: digues-li <b>"més curt"</b>, <b>"més ferm"</b> o <b>"en anglès"</b>.</p>
+
+<ol class="pr">
+  <li><b>Millorar un mail</b>
+    <span class="p">Reescriu aquest mail perquè soni professional i amable. És per a [qui és] i vull que quedi clar que [el que vull dir]. Màxim 6 línies. En [idioma].<br>Esborrany: [enganxa el teu mail, sense noms reals]</span></li>
+  <li><b>Respondre un mail</b>
+    <span class="p">He rebut aquest mail d'un client. Escriu una resposta en [anglès / castellà] que [accepti / demani més informació sobre] [el tema]. To cordial i professional.<br>Mail: [enganxa el mail, amb "Client A" en lloc del nom]</span></li>
+  <li><b>Preparar una visita</b>
+    <span class="p">Demà visito [empresa], que fabrica [què fan]. Busca a la web què fan, notícies dels últims 12 mesos i 5 preguntes que els podria fer. Cita les fonts.</span></li>
+  <li><b>Notes de visita dictades al mòbil</b>
+    <span class="p">Ara et dictaré les notes d'una visita. Ordena-les en: temes parlats, acords i propers passos (qui, què i quan). Després escriu-me el mail de seguiment.</span></li>
+  <li><b>Que t'expliqui una cosa</b>
+    <span class="p">Explica'm [la fitxa tècnica adjunta / aquest concepte] en llenguatge senzill, com si fos un comercial amb molta experiència però no tècnic. Amb un exemple del sector químic.</span></li>
+</ol>
+
+<h2>Tres frases que t'ajudaran sempre</h2>
+<ul>
+  <li><b>"Abans de començar, fes-me les preguntes que necessitis."</b></li>
+  <li><b>"D'on ho has tret? Dona'm la font."</b></li>
+  <li><b>"Torna a fer el càlcul des de zero, pas a pas."</b></li>
+</ul>
+
+<div class="box ajuda">
+  <b>Si t'encalles:</b> mira la xuleta, la FAQ del curs o pregunta-li al mateix Claude: <i>"Com es fa [això] a Claude?"</i><br>
+  <b>El teu formador:</b> <span class="linia">&nbsp;</span> &nbsp; <b>Seguiment cada:</b> <span class="linia" style="min-width:35mm">&nbsp;</span>
+</div>
+</div>
+
+</body>
+</html>

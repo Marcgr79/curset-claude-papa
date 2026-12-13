@@ -1,0 +1,196 @@
+FIL DE CORREUS — FICTICI (material de pràctica, M6)
+Incidència de qualitat: lot de Vallpox L-200 (resina epoxi líquida, QV-302) amb viscositat fora d'especificació.
+Client: Pinturas del Sur SA (Sevilla). Empresa: Químiques del Vallès SA (QVSA).
+Exercici: demana a Claude un resum, la cronologia i les contradiccions internes abans de trucar a la clienta. Mail més antic primer.
+
+Especificació de venda Vallpox L-200: viscositat a 25 °C 10.000–14.000 mPa·s; EEW 185–192 g/eq.
+
+======================================================================
+De:      Lucía Moreno <lmoreno@pinturasdelsur.example>
+Para:    Jordi Puig <jordi.puig@quimiquesvalles.example>
+Fecha:   lunes, 23 de noviembre de 2026, 8:52
+Asunto:  URGENTE – lote 2611-042 Vallpox L-200
+
+Buenos días Jordi:
+
+Ayer recibimos 4 bidones (880 kg) del lote 2611-042 de Vallpox L-200 (pedido 26-1187). Nuestro laboratorio ha medido una viscosidad de 16.800 mPa·s a 25 °C, muy por encima de vuestra especificación (máx. 14.000). Con esta viscosidad no podemos fabricar el esmalte de suelos, se nos bloquea la dosificación.
+
+Tenemos producción programada para el jueves 26. Necesito saber hoy qué hacemos.
+
+Un saludo,
+Lucía Moreno
+Responsable de Compras · Pinturas del Sur SA
+
+======================================================================
+De:      Lucía Moreno
+Para:    Jordi Puig
+CC:      Javier Ortega <jortega@pinturasdelsur.example>
+Fecha:   lunes, 23 de noviembre de 2026, 17:40
+Asunto:  RE: URGENTE – lote 2611-042 Vallpox L-200
+
+Jordi, no tengo respuesta. Pongo en copia a Javier, nuestro jefe de laboratorio, que os enviará el informe.
+
+Lucía
+
+======================================================================
+De:      Javier Ortega <jortega@pinturasdelsur.example>
+Para:    Jordi Puig
+CC:      Lucía Moreno
+Fecha:   martes, 24 de noviembre de 2026, 9:15
+Asunto:  Informe laboratorio – lote 2611-042
+
+Buenos días,
+
+Adjunto informe. Resultados (media de 3 medidas, Brookfield RVT, 25 °C):
+- Viscosidad: 16.800 mPa·s (espec. 10.000–14.000)
+- EEW: 189 g/eq (dentro de espec.)
+- Aspecto: ligeramente turbio, con algunos cristales en el fondo del bidón.
+
+Los bidones llegaron fríos al tacto. El camión venía de vuestro almacén y la temperatura exterior aquí estos días ha sido de 4–6 °C por la noche.
+
+Saludos,
+Javier Ortega
+Jefe de Laboratorio · Pinturas del Sur SA
+
+======================================================================
+From:    Jordi Puig
+To:      Xavier Soler <xavier.soler@quimiquesvalles.example>
+CC:      Laura Pons <laura.pons@quimiquesvalles.example>
+Date:    Tue, 24 Nov 2026, 10:02
+Subject: FW: Informe laboratorio – lote 2611-042 – URGENT
+
+Xavier, Laura,
+
+Sorry for writing in English, I'm forwarding this from the airport in Frankfurt and my phone keyboard is in English. Pinturas del Sur says lot 2611-042 of Vallpox L-200 is out of spec in viscosity (16,800 vs max 14,000). They have production on Thursday 26. Can you check the CoA and retained sample urgently? And Laura, can we send them a replacement lot before Thursday?
+
+I'm sorry I didn't answer Lucía yesterday, I was in meetings all day in Germany.
+
+Jordi
+
+======================================================================
+De:      Jordi Puig
+Para:    Lucía Moreno
+CC:      Javier Ortega
+Fecha:   martes, 24 de noviembre de 2026, 10:10
+Asunto:  RE: URGENTE – lote 2611-042 Vallpox L-200
+
+Lucía, Javier:
+
+Disculpad el retraso en contestar, ayer estuve todo el día en reuniones en Alemania. Ya he pasado el informe a nuestro departamento de calidad y a logística. Os digo algo hoy mismo.
+
+Jordi
+
+======================================================================
+De:      Xavier Soler
+Para:    Jordi Puig
+CC:      Laura Pons
+Fecha:   martes, 24 de noviembre de 2026, 15:30
+Asunto:  RE: FW: Informe laboratorio – lote 2611-042 – URGENT
+
+Jordi,
+
+He revisado el certificado de análisis y la muestra de retención del lote 2611-042:
+- Viscosidad a 25 °C: 12.900 mPa·s (dentro de especificación).
+- EEW: 188.
+
+El lote es correcto. Las resinas epoxi líquidas pueden cristalizar parcialmente si se almacenan o transportan por debajo de 10–15 °C, y eso sube mucho la viscosidad. Es reversible: calentando los bidones a 50–60 °C durante unas horas y homogeneizando, vuelve a su viscosidad normal. Está en la ficha técnica (apartado almacenamiento).
+
+Mi recomendación: NO enviar lote de sustitución. Explicar al cliente el procedimiento de calentamiento. Si quieren, puedo llamar a Javier mañana a primera hora.
+
+Xavier Soler
+Responsable de Calidad · QVSA
+
+======================================================================
+De:      Laura Pons
+Para:    Jordi Puig
+CC:      Xavier Soler
+Fecha:   martes, 24 de noviembre de 2026, 16:05
+Asunto:  RE: FW: Informe laboratorio – lote 2611-042 – URGENT
+
+Jordi,
+
+Ya está: he preparado 880 kg del lote 2611-051 y sale mañana miércoles por la mañana con el urgente a Sevilla, llega el jueves 26 antes de las 10 h. El coste del transporte urgente son 640 €. Los bidones malos los recogemos en el mismo viaje.
+
+Laura
+
+======================================================================
+From:    Xavier Soler
+To:      Laura Pons
+CC:      Jordi Puig
+Date:    Tue, 24 Nov 2026, 16:20
+Subject: RE: FW: Informe laboratorio – lote 2611-042 – URGENT
+
+Laura, did you read my mail? The lot is NOT bad. If we take it back, we are telling the customer it was our fault. Please hold the shipment until Jordi decides.
+
+Also: in which truck did the material travel? Was it a temperature-controlled truck? Our procedure for epoxy resins from November to March says it should be.
+
+Xavier
+
+======================================================================
+De:      Laura Pons
+Para:    Xavier Soler
+CC:      Jordi Puig
+Fecha:   martes, 24 de noviembre de 2026, 18:45
+Asunto:  RE: FW: Informe laboratorio – lote 2611-042 – URGENT
+
+Xavier, el camión era de grupaje normal, no isotermo. El transportista habitual con camión climatizado no tenía hueco esa semana y el cliente tenía prisa. No me consta que nadie me dijera que era obligatorio.
+
+El envío urgente lo dejo preparado; si mañana a las 8 h nadie me dice nada, sale.
+
+Laura
+
+======================================================================
+De:      Lucía Moreno
+Para:    Jordi Puig
+Fecha:   miércoles, 25 de noviembre de 2026, 7:58
+Asunto:  RE: URGENTE – lote 2611-042 Vallpox L-200
+
+Jordi, "os digo algo hoy mismo" fue ayer a las 10 h. Sigo sin noticias. Mañana tenemos producción. ¿Viene o no viene un lote nuevo? Si no, tengo que comprar a otro proveedor hoy.
+
+Lucía
+
+======================================================================
+De:      Jordi Puig
+Para:    Lucía Moreno
+CC:      Javier Ortega; Xavier Soler
+Fecha:   miércoles, 25 de noviembre de 2026, 8:20
+Asunto:  RE: URGENTE – lote 2611-042 Vallpox L-200
+
+Lucía, perdona de nuevo.
+
+Hoy sale un envío urgente con 880 kg de otro lote, que os llegará mañana antes de las 10 h, para que no paréis la producción. Además, nuestro responsable de calidad, Xavier Soler, llamará a Javier esta mañana: según nuestro análisis el lote original está dentro de especificación y la viscosidad alta se debe al frío durante el transporte; se recupera calentando los bidones. Os lo explicará con detalle.
+
+Os pediría que guardéis los 4 bidones del lote 2611-042 hasta que lo hablemos.
+
+Jordi
+
+======================================================================
+De:      Javier Ortega
+Para:    Jordi Puig; Xavier Soler
+CC:      Lucía Moreno
+Fecha:   miércoles, 25 de noviembre de 2026, 13:30
+Asunto:  RE: URGENTE – lote 2611-042 Vallpox L-200
+
+Hemos hablado con Xavier. Calentamos un bidón a 55 °C durante 6 horas: viscosidad 13.100 mPa·s. Correcto.
+
+Aun así, no tenemos capacidad para calentar bidones de forma habitual. Pedimos que a partir de ahora el material viaje en camión climatizado de noviembre a marzo, como está en vuestra ficha. Y que los costes de este incidente (horas de laboratorio y energía, unos 300 €) se tengan en cuenta.
+
+Javier
+
+======================================================================
+De:      Lucía Moreno
+Para:    Jordi Puig
+Fecha:   jueves, 26 de noviembre de 2026, 11:05
+Asunto:  RE: URGENTE – lote 2611-042 Vallpox L-200
+
+Jordi, el lote nuevo ha llegado a las 9:40, gracias.
+
+Ahora tenemos 8 bidones en lugar de 4. ¿Qué hacemos con los del lote 2611-042? ¿Nos los cobráis? ¿Los recogéis? Laura me dijo por teléfono ayer que los recogeríais "en el mismo viaje", pero el camionero no sabía nada.
+
+Por favor, mándame por escrito:
+1) Qué pasa con los 4 bidones y la factura.
+2) Qué medidas tomáis para que no vuelva a pasar en invierno.
+3) Respuesta a lo de los 300 € que pidió Javier.
+
+Gracias,
+Lucía
